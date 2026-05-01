@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_background">#111216</color>
+    <color name="color_primary">#0D2238</color>
+    <color name="color_primary_variant">#081424</color>
+    <color name="color_secondary">#E08B4C</color>
+    <color name="color_surface">#1B1C20</color>
+    <color name="color_text_primary">#F2F2F2</color>
+    <color name="color_text_secondary">#B0B3B8</color>
+    <color name="status_applied">#1E88E5</color>
+    <color name="status_interview">#FB8C00</color>
+    <color name="status_rejected">#E53935</color>
+    <color name="status_selected">#2E7D32</color>
+    <color name="status_waiting">#9E9E9E</color>
+    <style name="Theme.JobTraker" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryContainer">@color/color_primary_variant</item>
+        <item name="colorSecondary">@color/color_secondary</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_text_primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:statusBarColor">@color/color_primary_variant</item>
+        <item name="android:windowBackground">@color/color_background</item>
+    </style>
+</resources>

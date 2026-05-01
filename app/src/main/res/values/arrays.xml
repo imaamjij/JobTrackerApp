@@ -1,0 +1,25 @@
+<resources>
+    <string-array name="status_array">
+        <item>Applied</item>
+        <item>Interview</item>
+        <item>Waiting</item>
+        <item>Selected</item>
+        <item>Rejected</item>
+    </string-array>
+
+    <string-array name="status_filter_array">
+        <item>All</item>
+        <item>Applied</item>
+        <item>Interview</item>
+        <item>Waiting</item>
+        <item>Selected</item>
+        <item>Rejected</item>
+    </string-array>
+
+    <string-array name="sort_array">
+        <item>Date (Newest)</item>
+        <item>Date (Oldest)</item>
+        <item>Company (A-Z)</item>
+        <item>Company (Z-A)</item>
+    </string-array>
+</resources>

@@ -1,0 +1,15 @@
+<resources>
+    <color name="color_primary">#0D2238</color>
+    <color name="color_primary_variant">#081424</color>
+    <color name="color_secondary">#E08B4C</color>
+    <color name="color_background">#111216</color>
+    <color name="color_surface">#1B1C20</color>
+    <color name="color_text_primary">#F2F2F2</color>
+    <color name="color_text_secondary">#B0B3B8</color>
+
+    <color name="status_applied">#1E88E5</color>
+    <color name="status_interview">#FB8C00</color>
+    <color name="status_waiting">#9E9E9E</color>
+    <color name="status_selected">#2E7D32</color>
+    <color name="status_rejected">#E53935</color>
+</resources>
